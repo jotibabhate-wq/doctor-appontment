@@ -9,8 +9,30 @@
     <link rel="stylesheet" href="css/login.css">
         
     <title>Login</title>
-
-    
+<style>
+     body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url('img/b8.jpg');
+            background-size: cover;
+     }
+    nav {
+            background-color: transparent;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: #160202;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #00308f;
+        }
+    </style>
     
 </head>
 <body>
@@ -119,6 +141,10 @@
 
 
     <center>
+         <nav>
+        <a href="index.html">back</a>
+        
+    </nav>
     <div class="container">
         <table border="0" style="margin: 0;padding: 0;width: 60%;">
             <tr>

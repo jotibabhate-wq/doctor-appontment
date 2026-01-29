@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <style>
+    /* --- Basic Reset & Layout --- */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    /* --- Card Styling --- */
+    .contact-card {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      padding: 40px;
+    }
+    .contact-card h1 {
+      margin-bottom: 10px;
+      font-size: 28px;
+      color: #222;
+    }
+    .contact-card p {
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    /* --- Form Styling --- */
+    .form-group {
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 15px;
+      transition: border 0.3s;
+    }
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: #0077ff;
+      outline: none;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    button {
+      background: #0077ff;
+      color: #fff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #005fd1;
+    }
+
+    /* --- Contact Info Aside --- */
+    .contact-info {
+      margin-top: 40px;
+    }
+    .contact-info h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .contact-info ul {
+      list-style: none;
+    }
+    .contact-info li {
+      margin-bottom: 8px;
+    }
+    .contact-info a {
+      color: #0077ff;
+      text-decoration: none;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+     body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url('img/b8.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+        nav {
+            background-color: transparent;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: #160202;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #00308f;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        h1 {
+            color: #0047ab;
+        }
+        p {
+            line-height: 1.6;
+        }
+    
+  </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+  <div class="container">
+    <div class="contact-card">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <h2>Other Ways to Reach Us</h2>
+        <ul>
+          <li>Email: <a href="mailto:support@example.com">shripatil12@gmail.com</a></li>
+          <li>Phone: <a href="tel:+1234567890">7411526409 </a></li>
+          <li>Address: 1234 Project St, Suite 100, City, State 12345</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

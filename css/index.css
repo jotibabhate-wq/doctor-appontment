@@ -1,27 +1,55 @@
 body{
-    background-image: url(../img/bg01.jpg);
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: cover;
+    background-color: transparent;
     height: 100%;
+}
+
+.background-slider {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.nav-bar {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
 }
 
 html, body {
     height: 100%;
     margin: 0;
-  }
-  
+}
+
 .full-height {
     background: rgba(26, 26, 26, 0.548);
     background-attachment: fixed;
-    max-height: 100vh;
-    height: 100vh;
-
-
+    min-height: 100vh;
+    height: auto;
+    position: relative;
+    z-index: 1;
 }
 table{
     width: 100%;
     padding-top: 5px;
+    align-items: center;
     
 }
 .heading-text{
@@ -32,6 +60,8 @@ table{
     margin-top: 15%;
     text-align: center;
     margin-bottom: 0;
+    align-items: center;
+    margin-left: 50px;
 }
 
 .sub-text2{
@@ -41,6 +71,7 @@ table{
     font-weight: 400;
     text-align: center;
     margin-top: 0;
+    
 }
 
 

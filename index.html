@@ -12,18 +12,79 @@
         table{
             animation: transitionIn-Y-bottom 0.5s;
         }
+        
+        /* Background Slider Styles - Only added this */
+        .background-slider {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        
+        .slide.active {
+            opacity: 1;
+        }
+        
+        /* Add slight overlay for better readability */
+        .background-slider::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 1;
+        }
+        
+        /* Ensure content stays above slider */
+        .full-height {
+            position: relative;
+            z-index: 2;
+        }
     </style>
         
 </head>
 <body>
+    <div class="background-slider">
+        <div class="slide active" style="background-image: url('img/bg01.jpg');"></div>
+        <div class="slide" style="background-image: url('img/b3.jpg');"></div>
+        <div class="slide" style="background-image: url('img/b4.jpg');"></div>
+        <div class="slide" style="background-image: url('img/b8.jpg');"></div>
+    </div>
     
     <div class="full-height">
         <center>
         <table border="0">
-            <tr>
-                <td width="80%">
+            <tr class="nav-bar">
+                <td width="60%">
                     <font class="edoc-logo">eDoc. </font>
                     <font class="edoc-logo-sub">| THE ECHANNELING PROJECT</font>
+                </td>
+                <td width="10%">
+                   <a href="index.html"  class="non-style-link"><p class="nav-item">HOME</p></a>
+                </td>
+                <td width="10%">
+                   <a href="about.html"  class="non-style-link"><p class="nav-item">ABOUT</p></a>
+                </td>
+                <td width="10%">
+                   <a href="contact.html"  class="non-style-link"><p class="nav-item">CONTACT</p></a>
                 </td>
                 <td width="10%">
                    <a href="login.php"  class="non-style-link"><p class="nav-item">LOGIN</p></a>
@@ -34,30 +95,29 @@
             </tr>
             
             <tr>
-                <td  colspan="3">
+                <td colspan="6" style="text-align: center; vertical-align: middle;">
                     <p class="heading-text">Avoid Hassles & Delays.</p>
-
                 </td>
             </tr>
             <tr>
-                <td  colspan="3">
+                <td colspan="6" style="text-align: center; vertical-align: middle;">
                     <p class="sub-text2">How is health today, Sounds like not good!<br>Don't worry. Find your doctor online Book as you wish with eDoc. <br>
                     We offer you a free doctor channeling service, Make your appointment now.</p>
                 </td>
             </tr>
             <tr>
                 
-                <td colspan="3">
+                <td colspan="6" style="text-align: center; vertical-align: middle;">
                     <center>
-                    <a href="login.php" >
-                        <input type="button" value="Make Appointment" class="login-btn btn-primary btn" style="padding-left: 25px;padding-right: 25px;padding-top: 10px;padding-bottom: 10px;">
-                    </a>
-                </center>
+                        <a href="login.php">
+                            <input type="button" value="Make Appointment" class="login-btn btn-primary btn" style="padding-left: 25px;padding-right: 25px;padding-top: 10px;padding-bottom: 10px;">
+                        </a>
+                    </center>
                 </td>
                 
             </tr>
             <tr>
-                <td colspan="3">
+                <td colspan="6">
                    
                 </td>
             </tr>
@@ -66,5 +126,18 @@
     </center>
     
     </div>
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        // Start the slider
+        setInterval(nextSlide, 3000);
+    </script>
 </body>
 </html>
